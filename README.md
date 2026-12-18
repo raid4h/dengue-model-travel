@@ -5,7 +5,7 @@
 If a dengue model is trained on routine blood-count features at one Bangladeshi site, does it still work at other sites?
 This project uses only **age, sex, platelet count and white-cell count (no NS1 test)** and compares four datasets from Bangladesh.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<username>/<repo>/blob/main/Group5_Dengue_Final.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raid4h/dengue-model-travel/blob/main/Group5_Dengue_Final.ipynb)
 
 ---
 
@@ -131,3 +131,7 @@ All four datasets are public datasets on Mendeley Data. They are included unmodi
 ## Caveat
 
 This is a university course project on public datasets. It is not a clinical tool and should not be used for diagnosis.
+
+## License
+
+MIT — see [LICENSE](./LICENSE).
